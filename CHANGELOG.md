@@ -20,6 +20,7 @@ For the purpose of determining breaking changes:
 
 ### :house: Internal
 
+- Add contributing guidelines
 - Update CI dependencies
 
 ## [0.7.0] - 2026-10-11
